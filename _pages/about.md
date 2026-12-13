@@ -1,12 +1,19 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
+I am currently associated with the Department of ECE at LNMIIT, Jaipur. Formerly, I was with the Department of ECE at the Indian Institute of Information Technology (IIIT) Kota. I received my Doctor of Philosophy degree supervised by [Dr. Divyang Rawal]([URL_HERE](https://lnmiit.ac.in/faculty-list/dr-divyang-r-rawal/)), with a thesis entitled "Analysis of NOMA over TWDP Fading for 5G and Beyond Wireless Systems," [Thesis Link](https://shodhganga.inflibnet.ac.in/handle/10603/560346) from LNMIIT, Jaipur, India, in 2024, and my M.Tech. degree from MNIT Jaipur, India, in 2013, under supervision of [Mr. Rakesh Bairathi](https://mnit.ac.in/dept_ece/profile?fid=RqU=). I have more than ten years of experience in academics, research, and administration. I focus my research interests on 5G/6G PHY link-level simulation, cooperative communication, MIMO, OFDM, index modulation, intelligent reflecting surfaces, and NOMA analysis. 
+
+<!--
+I am also associated with DNN Wireless Technologies as a Research Consultant since August 2023, and I am working on 5G and beyond communication systems. Moreover, with the advent of high-speed optical communication, I am working on high-speed multimedia transmission via IR/LED, and I am prototyping a 5G NR-enabled wireless repeater. I have also served as a TPC member for several IEEE events, including WCNC, FNWF, and ANTS, and I serve as a reviewer for prestigious journals. I am an active Senior Member of IEEE, and I have published more than 26 research publications, including peer-reviewed articles and flagship conference proceedings.
+-->
+
+<!--
 This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
  You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
@@ -53,4 +60,5 @@ Example: editing a Markdown file for a talk
 
 For more info
 ------
+-->
 More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
