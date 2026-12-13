@@ -7,7 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am currently associated with the Department of ECE at LNMIIT, Jaipur. Formerly, I was with the Department of ECE at the Indian Institute of Information Technology (IIIT) Kota. I received my Doctor of Philosophy degree supervised by [Dr. Divyang Rawal]([URL_HERE](https://lnmiit.ac.in/faculty-list/dr-divyang-r-rawal/)), with a thesis entitled "Analysis of NOMA over TWDP Fading for 5G and Beyond Wireless Systems," [Thesis Link](https://shodhganga.inflibnet.ac.in/handle/10603/560346) from LNMIIT, Jaipur, India, in 2024, and my M.Tech. degree from MNIT Jaipur, India, in 2013, under supervision of [Mr. Rakesh Bairathi](https://mnit.ac.in/dept_ece/profile?fid=RqU=). I have more than ten years of experience in academics, research, and administration. I focus my research interests on 5G/6G PHY link-level simulation, cooperative communication, MIMO, OFDM, index modulation, intelligent reflecting surfaces, and NOMA analysis. 
+I am currently associated with the Department of ECE at LNMIIT, Jaipur. Formerly, I was with the Department of ECE at the Indian Institute of Information Technology (IIIT) Kota.
+
+I received my Doctor of Philosophy degree supervised by [Dr. Divyang Rawal](https://lnmiit.ac.in/faculty-list/dr-divyang-r-rawal/), with a thesis entitled "Analysis of NOMA over TWDP Fading for 5G and Beyond Wireless Systems," [Thesis Link](https://shodhganga.inflibnet.ac.in/handle/10603/560346) from LNMIIT, Jaipur, India, in 2024, and my M.Tech. degree from MNIT Jaipur, India, in 2013, under supervision of [Mr. Rakesh Bairathi](https://mnit.ac.in/dept_ece/profile?fid=RqU=). 
+
+I have more than ten years of experience in academics, research, and administration. I focus my research interests on 5G/6G PHY link-level simulation, cooperative communication, MIMO, OFDM, index modulation, intelligent reflecting surfaces, and NOMA analysis. 
 
 <!--
 I am also associated with DNN Wireless Technologies as a Research Consultant since August 2023, and I am working on 5G and beyond communication systems. Moreover, with the advent of high-speed optical communication, I am working on high-speed multimedia transmission via IR/LED, and I am prototyping a 5G NR-enabled wireless repeater. I have also served as a TPC member for several IEEE events, including WCNC, FNWF, and ANTS, and I serve as a reviewer for prestigious journals. I am an active Senior Member of IEEE, and I have published more than 26 research publications, including peer-reviewed articles and flagship conference proceedings.
