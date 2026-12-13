@@ -2,6 +2,18 @@
 title: "Performance of Downlink SISO NR System using MMSE-IRC Receiver"
 collection: publications
 permalink: /publication/2020-09-10-performance-of-downlink-siso-nr-system-using-mmse-irc-receiver
+venue: '2020 IEEE 3rd 5G World Forum (5GWF)'
+authors: 'R. Makkar, V. Kotha, M. Sheeba Kumari, D. Rawal, V. K. Chakka and N. Kumar'
+type: 'conferences'
+---
+
+
+
+<!--
+---
+title: "Performance of Downlink SISO NR System using MMSE-IRC Receiver"
+collection: publications
+permalink: /publication/2020-09-10-performance-of-downlink-siso-nr-system-using-mmse-irc-receiver
 date: 2020-09-10
 venue: '2020 IEEE 3rd 5G World Forum (5GWF)'
 paperurl: 'https://ieee.org'
@@ -9,3 +21,4 @@ citation: 'R. Makkar, V. Kotha, M. Sheeba Kumari, D. Rawal, V. K. Chakka and N. 
 ---
 
 Simulation results also show performance improvement over various parameters like sum-rate, interference mitigation and BER compared to prior technologies i.e. 4G-LTE, WiMAX, etc.
+-->
