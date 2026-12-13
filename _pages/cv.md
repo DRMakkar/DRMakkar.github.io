@@ -1,3 +1,8 @@
+**CV**
+
+[Download here - PDF]() — last updated December 2026.
+
+<!--
 ---
 layout: archive
 title: "CV"
@@ -62,3 +67,6 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+
+
+-->
