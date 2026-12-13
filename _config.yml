@@ -42,7 +42,7 @@ author:
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
-  researchgate     : "https://www.researchgate.net/profile/Rahul-Makkar?ev=hdr_xprf"
+  researchgate     : # URL "https://www.researchgate.net/profile/Rahul-Makkar?ev=hdr_xprf"
   scopus           : "https://www.scopus.com/authid/detail.uri?authorId=57209877680"
   zotero           : # URL
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "www.linkedin.com/in/rmakkar"
+  linkedin         : "https://www.linkedin.com/in/rmakkar/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
