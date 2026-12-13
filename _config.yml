@@ -26,8 +26,8 @@ author:
   avatar           : "bio-photo.png"
   name             : "Rahul Makkar"
   pronouns         : # example: "he/his"  
-  bio              : "5G/6G Researcher"
-  location         : ""
+  bio              : "5G/6G Researcher LNMIIT Jaipur"
+  location         : # URL
   employer         : "LNMIIT Jaipur"
   uri              : # URL
   email            : "rahul.makkar@ieee.org" 
