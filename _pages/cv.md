@@ -1,6 +1,6 @@
 **CV**
 
-[Download here - PDF](files/CV_Dec2026.pdf) — last updated December 2026.
+[Download here - PDF]() — last updated December 2026.
 
 <!--
 ---
