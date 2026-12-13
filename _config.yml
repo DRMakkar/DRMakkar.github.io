@@ -23,11 +23,11 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "bio-photo.png"
+  name             : "Rahul Makkar"
   pronouns         : # example: "he/his"  
   bio              : "5G/6G Researcher"
-  location         : "Earth"
+  location         : ""
   employer         : "LNMIIT Jaipur"
   uri              : # URL
   email            : "rahul.makkar@ieee.org" 
@@ -41,7 +41,7 @@ author:
   orcid            : "https://orcid.org/0000-0002-2649-6783"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : ""
   researchgate     : "https://www.researchgate.net/profile/Rahul-Makkar?ev=hdr_xprf"
   scopus           : "https://www.scopus.com/authid/detail.uri?authorId=57209877680"
   zotero           : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
