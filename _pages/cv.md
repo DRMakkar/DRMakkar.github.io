@@ -1,6 +1,13 @@
+---
+layout: page
+title: CV
+permalink: /cv/
+---
+
 **CV**
 
 [Download here - PDF](/files/CV_Dec2026.pdf) — last updated December 2026.
+
 
 <!--
 ---
