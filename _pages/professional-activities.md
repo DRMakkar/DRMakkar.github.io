@@ -12,7 +12,7 @@ author_profile: true
 * Reviewer for IEEE Transactions on Mobile Computing (TMC).
 * Reviewer for Journal of Telecommunication Systems, Springer Publication.
 * Reviewer for Journal of Digital Signal Processing (DSP).
-* Reviewer for  Elsevier Publication.
+* Reviewer for Elsevier Publication.
 * Reviewer for Physical Communication.
 * Reviewer for International Journal of Communications Systems (IJCS).
 * Reviewer for International Journal of Wireless Personal Communications (WPC), Springer Publication.
@@ -36,9 +36,3 @@ author_profile: true
 * Reviewer for International Conference on recent trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC), 2024.
 * Reviewer for IEEE 6th Conference on Information and Communication Technology (IEEE-CICT 2022).
 * Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2021.
-
-<!--
-* **Session Chair:** IEEE Wireless Communications and Networking Conference (WCNC, Dubai, 2024).
-* **Technical Program Committee (TPC) Member:** IEEE Future Networks World Forum (FNWF) and IEEE ICRAIE.
-* **Conference Reviewer:** TPC and review service for numerous international IEEE conferences (including FNWF, INDISCON, CONECCT, PIMRC, and ANTS).
--->
