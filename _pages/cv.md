@@ -5,7 +5,7 @@ permalink: /cv/
 author_profile: true
 ---
 
-**CV**
+<!-- **CV** -->
 
 [Download here - PDF](/files/CV_Dec2026.pdf) — last updated December 2026.
 
