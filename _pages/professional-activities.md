@@ -25,12 +25,12 @@ author_profile: true
 * **Elsevier & Others:** *Elsevier Publication*, *Journal of Digital Signal Processing (DSP)*, *Physical Communication*, *International Journal of Communications Systems (IJCS)*, and *Journal of Electronics and Electrical Engineering*.
 
 ### Service to International Conferences
-* Reviewer for IEEE Future Networks World Forum (FNWF) 2026.
-* Reviewer for IEEE International Conference on Technology, Engineering, Management for Societal Impact (TEMSMET) 2026.
-* Reviewer for IEEE India Council International Subsections Conference (INDISCON) 2026.
-* Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies (IEEE CONECCT) 2026.
-* TPC member in IEEE Future Networks World Forum (FNWF) 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee).
-* Reviewer for IEEE International Conference on Data, Decision and Systems (ICDDS) 2025.
+* Reviewer for IEEE Future Networks World Forum (FNWF) 2026. [Certificate](/assets/certificates/fnwf26-certificate.pdf)
+* Reviewer for IEEE International Conference on Technology, Engineering, Management for Societal Impact (TEMSMET) 2026. [Certificate](/assets/certificates/Certificate - Dr. Rahul Makkar TEMSMET 2026.pdf)
+* Reviewer for IEEE India Council International Subsections Conference (INDISCON) 2026. [Certificate](/assets/certificates/0558_Rahul_Makkar INDISCON 2026.pdf)
+* Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies (IEEE CONECCT) 2026. [Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)
+* TPC member in IEEE Future Networks World Forum (FNWF) 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee). 
+* Reviewer for IEEE International Conference on Data, Decision and Systems (ICDDS) 2025. [Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)
 * Chaired a session at IEEE Wireless Communications and Networking Conference (WCNC), in Dubai, 2024.
 * TPC member in IEEE International Conference on Recent Advances and Innovations in Engineering (ICRAIE), 2025 - 2022.
 * Reviewer for IEEE International Conference on Robotics, Communication and Soft Computing (RCSC ’ 2025).
