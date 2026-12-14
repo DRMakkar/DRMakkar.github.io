@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2022-noma-lrs
 date: 2022-08-29
 venue: "Int J Commun Syst."
-authors: R. Makkar, D. Dixit, D. Rawal, N. Sharma and S. Sharma
+authors: R. Makkar, D. Rawal, N. Sharma and A. Gupta
 category: "manuscripts"
 ---
 
