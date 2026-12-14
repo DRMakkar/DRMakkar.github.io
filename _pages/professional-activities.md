@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 ### Service to International Journals
+<!--
 * Reviewer for IEEE Transactions on Wireless Communications (TWC).
 * Reviewer for IEEE Communications Letters (CL).
 * Reviewer for IEEE Transactions on Sustainable Computing (TSUSC).
@@ -17,6 +18,11 @@ author_profile: true
 * Reviewer for International Journal of Communications Systems (IJCS).
 * Reviewer for International Journal of Wireless Personal Communications (WPC), Springer Publication.
 * Reviewer for Journal of Electronics and Electrical Engineering.
+-->
+* Dr. Rahul Makkar serves as a peer reviewer for prominent academic journals across IEEE, Springer, and Elsevier. His editorial and review contributions include:
+* **IEEE:** *IEEE Transactions on Wireless Communications (TWC)*, *IEEE Transactions on Mobile Computing (TMC)*, *IEEE Communications Letters (CL)*, and *IEEE Transactions on Sustainable Computing (TSUSC)*.
+* **Springer:** *Journal of Telecommunication Systems* and *International Journal of Wireless Personal Communications (WPC)*.
+* **Elsevier & Others:** *Elsevier Publication*, *Journal of Digital Signal Processing (DSP)*, *Physical Communication*, *International Journal of Communications Systems (IJCS)*, and *Journal of Electronics and Electrical Engineering*.
 
 ### Service to International Conferences
 * Reviewer for IEEE Future Networks World Forum (FNWF) 2026.
