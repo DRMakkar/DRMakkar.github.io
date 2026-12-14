@@ -8,6 +8,6 @@ authors: R. Makkar, D. Rawal, V. K. Chakka and P. Xiao
 category: "conferences"
 ---
 
-R. Makkar, D. Rawal, V. K. Chakka and P. Xiao,
+R. Makkar, D. Rawal, V. K. Chakka and P. Xiao
 
 [Access here](https://ieeexplore.ieee.org/document/11711935)
