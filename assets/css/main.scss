@@ -32,7 +32,8 @@
 
 /* Ensures the main content area fills the screen height so the footer sits at the bottom */
 #main {
-  min-height: calc(100vh - 180px);
+  min-height: calc(100vh - 160px) !important;
+  display: flow-root !important;
 }
 
 .page__footer {
