@@ -7,34 +7,22 @@ author_profile: true
 
 ### Conferences Attended & Presented
 
-<div style="text-align: justify;" markdown="1">
-
-- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/PIMRC_2026.pdf'); return false;">CERTIFICATE</a>
-
-</div>
-
-<!-- Certificate Pop-up Modal -->
-<div id="certModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.8);">
-  <div style="position:relative; margin:3% auto; width:85%; max-width:900px; height:85%; background:#fff; border-radius:6px; overflow:hidden;">
-    <button type="button" onclick="closeCert()" style="position:absolute; top:10px; right:15px; z-index:10000; background:#d9534f; color:#fff; border:none; padding:6px 12px; font-size:14px; font-weight:bold; border-radius:4px; cursor:pointer;">✕ Close</button>
-    <iframe id="certFrame" src="" width="100%" height="100%" style="border:none;"></iframe>
-  </div>
-</div>
-
-<script>
-  function openCert(pdfUrl) {
-    document.getElementById('certFrame').src = pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0';
-    document.getElementById('certModal').style.display = 'block';
-  }
-  function closeCert() {
-    document.getElementById('certModal').style.display = 'none';
-    document.getElementById('certFrame').src = '';
-  }
-</script>
-
+**2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <br> 
+**2025** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2025, Presented two research papers, New Delhi. <br>
+**2025** — Presenter, IEEE Future Networks World Forum (FNWF) 2025, Presented research paper, Bangalore. <br>
+**2024** — Presenter, 25th Edition of IEEE Wireless Communications and Networking Conference (WCNC) 2024, Presented research paper, Dubai, United Arab Emirates. <br>
+**2023** — Presenter, 2nd Edition of IEEE Delhi Section Flagship Conference (DELCON) 2023, Presented research paper in an ONLINE mode, Rajpura, Punjab. **(Recepient of Best Paper Award)** <br>
+**2022** — Presenter, IEEE 96th Vehicular Technology Conference (VTC2022-Fall) 2022, Presented research paper in an ONLINE mode, London, United Kingdom. <br>
+**2022** — Presenter, 13th International Conference on Information and Communication Technology Convergence (ICTC) 2022, Presented research paper in an ONLINE mode,South Korea. <br>
+**2021** — Presenter, IEEE Region 10 Conference (TENCON) 2021, Presented research paper in an ONLINE mode, Auckland NZ. <br>
+**2021** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2021, Presented research paper in an ONLINE mode. <br>
+**2021** — Attended, 17th India Council International Conference (INDICON) 2021, in an ONLINE mode, Kolkata. <br>
+**2021** — Presenter, 10th International Conference on Information and Automation for Sustainability (ICIAfS) 2021, Presented research paper in an ONLINE mode, Sri Lanka. <br>
+**2020** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2020, Presented research paper in an ONLINE mode, New Delhi. <br>
+**2020** — Presenter, 17th India Council International Conference (INDICON) 2020, Presented research paper in an ONLINE mode, New Delhi. <br>
 
 <!--
-**2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. [CERTIFICATE](/files/PIMRC_2026.pdf) <br> <!-- https://drive.google.com/file/d/1V1z_Jcxo8d8FD45Y4LR7pESgsc_2V6fm/view?usp=sharing 
+**2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. [CERTIFICATE](https://drive.google.com/file/d/1V1z_Jcxo8d8FD45Y4LR7pESgsc_2V6fm/view?usp=sharing) <br>
 **2025** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2025, Presented two research papers, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1Px-STwxEDdDRRfGYWA8GUCrJ-jpPLfnH/view?usp=sharing) <br>
 **2025** — Presenter, IEEE Future Networks World Forum (FNWF) 2025, Presented research paper, Bangalore. [CERTIFICATE](https://drive.google.com/file/d/1_Keoxq0NRtblu-27ADR1XpiWZqNFtpB4/view?usp=sharing) <br>
 **2024** — Presenter, 25th Edition of IEEE Wireless Communications and Networking Conference (WCNC) 2024, Presented research paper, Dubai, United Arab Emirates. [CERTIFICATE](https://drive.google.com/file/d/13OIapPa6821dSFxzqbtTA1IgHLf0KLwN/view?usp=sharing) <br>
@@ -47,7 +35,7 @@ author_profile: true
 **2021** — Presenter, 10th International Conference on Information and Automation for Sustainability (ICIAfS) 2021, Presented research paper in an ONLINE mode, Sri Lanka. [CERTIFICATE](https://drive.google.com/file/d/1wDWPOrO5tUuoFml6YCKyJG8PqSlHHgMt/view?usp=sharing) <br>
 **2020** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2020, Presented research paper in an ONLINE mode, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1VZvjoTaM8ERC5wVH_X0b6AhsrAUQpqFD/view?usp=sharing) <br>
 **2020** — Presenter, 17th India Council International Conference (INDICON) 2020, Presented research paper in an ONLINE mode, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1OURKAnGHBWVbbwOqsmVJVs3EzEzaE7Vu/view?usp=sharing) <br>
-
+-->
 
 ### Invited Talks
 
@@ -120,4 +108,33 @@ author_profile: true
 * **Short-Term Course**, "VLSI through ICT" | Organized by NITTTR, Anand ICE, Jaipur, India (March 14–18, 2017).
 * **Two-Day Workshop**, "Antenna design and simulations using FEKO" | Amity Jaipur, India (November 13–14, 2014).
 * **Five-Day Short-Term Course (STC)**, "Advancement of Signal Processing and Communications" | MNIT, Jaipur, India (May 19–23, 2014).
+
+
+
+
+<!--
+<div style="text-align: justify;" markdown="1">
+
+- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/PIMRC_2026.pdf'); return false;">CERTIFICATE</a>
+
+</div>
+
+<!-- Certificate Pop-up Modal -->
+<div id="certModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.8);">
+  <div style="position:relative; margin:3% auto; width:85%; max-width:900px; height:85%; background:#fff; border-radius:6px; overflow:hidden;">
+    <button type="button" onclick="closeCert()" style="position:absolute; top:10px; right:15px; z-index:10000; background:#d9534f; color:#fff; border:none; padding:6px 12px; font-size:14px; font-weight:bold; border-radius:4px; cursor:pointer;">✕ Close</button>
+    <iframe id="certFrame" src="" width="100%" height="100%" style="border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  function openCert(pdfUrl) {
+    document.getElementById('certFrame').src = pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0';
+    document.getElementById('certModal').style.display = 'block';
+  }
+  function closeCert() {
+    document.getElementById('certModal').style.display = 'none';
+    document.getElementById('certFrame').src = '';
+  }
+</script>
 -->
