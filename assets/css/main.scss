@@ -30,9 +30,14 @@
     "layout/sidebar"
 ;
 
-/* Global rule: fits header + main + footer cleanly inside 100vh on short pages */
+/* Removes the built-in 9em white space below the footer without changing layout */
+body {
+  padding-bottom: 0 !important;
+}
+
+/* Stretches the main area uniformly on all pages so the footer sits at the bottom */
 #main {
-  min-height: calc(100vh - 250px) !important;
+  min-height: calc(100vh - 210px) !important;
   display: flow-root !important;
 }
 
@@ -44,5 +49,6 @@
   clear: both !important;
   width: 100% !important;
   margin-top: 2em !important;
+  margin-bottom: 0 !important;
   float: none !important;
 }
