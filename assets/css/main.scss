@@ -8,6 +8,9 @@
    sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
+---
+---
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -37,13 +40,30 @@
     "layout/sidebar"
 ;
 
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Stretches the main content area to fill extra screen space */
+#main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+/* Pins the footer to the bottom */
 .page__footer {
   display: block !important;
   position: relative !important;
-  top: auto !important;
-  left: auto !important;
   clear: both !important;
   width: 100% !important;
-  margin-top: 3em !important;
+  flex-shrink: 0 !important;
+  margin-top: auto !important;
   float: none !important;
 }
