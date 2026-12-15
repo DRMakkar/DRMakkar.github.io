@@ -36,3 +36,11 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+.page__footer {
+  position: relative !important;
+  clear: both !important;
+  width: 100% !important;
+  margin-top: 3em !important;
+  float: none !important;
+}
