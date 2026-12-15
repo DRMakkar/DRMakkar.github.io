@@ -7,7 +7,7 @@ author_profile: true
 
 ### Conferences Attended & Presented
 
-**2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. [CERTIFICATE](https://drive.google.com/file/d/1V1z_Jcxo8d8FD45Y4LR7pESgsc_2V6fm/view?usp=sharing) <br>
+**2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. [CERTIFICATE](files/PIMRC_2026.pdf) <br> <!-- https://drive.google.com/file/d/1V1z_Jcxo8d8FD45Y4LR7pESgsc_2V6fm/view?usp=sharing -->
 **2025** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2025, Presented two research papers, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1Px-STwxEDdDRRfGYWA8GUCrJ-jpPLfnH/view?usp=sharing) <br>
 **2025** — Presenter, IEEE Future Networks World Forum (FNWF) 2025, Presented research paper, Bangalore. [CERTIFICATE](https://drive.google.com/file/d/1_Keoxq0NRtblu-27ADR1XpiWZqNFtpB4/view?usp=sharing) <br>
 **2024** — Presenter, 25th Edition of IEEE Wireless Communications and Networking Conference (WCNC) 2024, Presented research paper, Dubai, United Arab Emirates. [CERTIFICATE](https://drive.google.com/file/d/13OIapPa6821dSFxzqbtTA1IgHLf0KLwN/view?usp=sharing) <br>
