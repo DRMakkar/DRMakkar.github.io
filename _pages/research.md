@@ -29,15 +29,14 @@ I actively collaborate with researchers across India and international instituti
 * **Dr. Mahendra K. Shukla** — ABV-Indian Institute of Information Technology and Management (IIITM), Gwalior
 * **Dr. Gurinder Singh** — Delhi University
   
-### Doctoral Student (Co-authors)
-* **Dr. Kotha Venugopalachary** — UPES, Dehradun (Research Scholar, Shiv Nadar University)
-* **Dr. Akshita Gupta** — Postdoctoral University of Dublin
-* **Ms. Sandhya Soni** — LNM Institute of Information Technology (LNMIIT), Jaipur
-* **Dr. Nilesh Banker** — Government Engineering College (GEC), Gandhinagar
-
 ### Home Institute & Industry
 * **Dr. Divyang Rawal** (Thesis Supervisor) — LNM Institute of Information Technology (LNMIIT), Jaipur
 * **Prof. Ranjan Gangopadhyay** — LNM Institute of Information Technology (LNMIIT), Jaipur
 * **Dr. Laxmikant Minz** — Parallel Wireless
 
+### Doctoral Student (Co-authors)
+* **Dr. Kotha Venugopalachary** — UPES, Dehradun (Research Scholar, Shiv Nadar University)
+* **Dr. Nilesh Banker** — Government Engineering College (GEC), Gandhinagar
+* **Dr. Sandhya Soni** — LNMIIT
+* **Dr. Akshita Gupta** — Postdoctoral University of Dublin 
 
