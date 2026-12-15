@@ -109,32 +109,3 @@ author_profile: true
 * **Two-Day Workshop**, "Antenna design and simulations using FEKO" | Amity Jaipur, India (November 13–14, 2014).
 * **Five-Day Short-Term Course (STC)**, "Advancement of Signal Processing and Communications" | MNIT, Jaipur, India (May 19–23, 2014).
 
-
-
-
-<!--
-<div style="text-align: justify;" markdown="1">
-
-- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/PIMRC_2026.pdf'); return false;">CERTIFICATE</a>
-
-</div>
-
-<!-- Certificate Pop-up Modal -->
-<div id="certModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.8);">
-  <div style="position:relative; margin:3% auto; width:85%; max-width:900px; height:85%; background:#fff; border-radius:6px; overflow:hidden;">
-    <button type="button" onclick="closeCert()" style="position:absolute; top:10px; right:15px; z-index:10000; background:#d9534f; color:#fff; border:none; padding:6px 12px; font-size:14px; font-weight:bold; border-radius:4px; cursor:pointer;">✕ Close</button>
-    <iframe id="certFrame" src="" width="100%" height="100%" style="border:none;"></iframe>
-  </div>
-</div>
-
-<script>
-  function openCert(pdfUrl) {
-    document.getElementById('certFrame').src = pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0';
-    document.getElementById('certModal').style.display = 'block';
-  }
-  function closeCert() {
-    document.getElementById('certModal').style.display = 'none';
-    document.getElementById('certFrame').src = '';
-  }
-</script>
--->
