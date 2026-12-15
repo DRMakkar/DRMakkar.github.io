@@ -9,7 +9,7 @@ author_profile: true
 
 <div style="text-align: justify;" markdown="1">
 
-- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/pimrc2026.pdf'); return false;">CERTIFICATE</a>
+- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/PIMRC_2026.pdf'); return false;">CERTIFICATE</a>
 
 </div>
 
