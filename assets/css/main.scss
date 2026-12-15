@@ -1,3 +1,6 @@
+---
+---
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -27,28 +30,13 @@
     "layout/sidebar"
 ;
 
-html, body {
-  height: 100%;
-  margin: 0;
-}
-
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-#main {
-  flex: 1 0 auto;
-  width: 100%;
-}
-
 .page__footer {
   display: block !important;
   position: relative !important;
+  top: auto !important;
+  left: auto !important;
   clear: both !important;
   width: 100% !important;
-  flex-shrink: 0 !important;
-  margin-top: auto !important;
+  margin-top: 3em !important;
   float: none !important;
 }
