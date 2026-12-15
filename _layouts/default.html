@@ -9,6 +9,29 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    <style>
+      html {
+        position: relative !important;
+        min-height: 100% !important;
+      }
+
+      body {
+        position: static !important;
+        margin: 0 !important;
+        padding-bottom: 9em !important;
+      }
+
+      .page__footer {
+        position: absolute !important;
+        bottom: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        margin-top: 0 !important;
+        clear: both !important;
+        float: none !important;
+      }
+    </style>
   </head>
 
   <body>
@@ -29,25 +52,3 @@ layout: compress
 
   </body>
 </html>
-
-html {
-  position: relative !important;
-  min-height: 100% !important;
-}
-
-body {
-  position: static !important;
-  margin: 0 !important;
-  padding-bottom: 9em !important;
-}
-
-.page__footer {
-  position: absolute !important;
-  bottom: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  width: 100% !important;
-  margin-top: 0 !important;
-  clear: both !important;
-  float: none !important;
-}
