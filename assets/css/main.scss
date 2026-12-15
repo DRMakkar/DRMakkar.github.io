@@ -30,6 +30,11 @@
     "layout/sidebar"
 ;
 
+/* Ensures the main content area fills the screen height so the footer sits at the bottom */
+#main {
+  min-height: calc(100vh - 180px);
+}
+
 .page__footer {
   display: block !important;
   position: relative !important;
