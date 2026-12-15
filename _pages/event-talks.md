@@ -9,9 +9,28 @@ author_profile: true
 
 <div style="text-align: justify;" markdown="1">
 
-- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="javascript:void(0);" onclick="openCert('/files/pimrc2026.pdf')">CERTIFICATE</a>
+- **2026** — Presenter, 37th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC 2026), Presented two research papers, Singapore. <a href="#cert" onclick="openCert('/files/pimrc2026.pdf'); return false;">CERTIFICATE</a>
 
 </div>
+
+<!-- Certificate Pop-up Modal -->
+<div id="certModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.8);">
+  <div style="position:relative; margin:3% auto; width:85%; max-width:900px; height:85%; background:#fff; border-radius:6px; overflow:hidden;">
+    <button type="button" onclick="closeCert()" style="position:absolute; top:10px; right:15px; z-index:10000; background:#d9534f; color:#fff; border:none; padding:6px 12px; font-size:14px; font-weight:bold; border-radius:4px; cursor:pointer;">✕ Close</button>
+    <iframe id="certFrame" src="" width="100%" height="100%" style="border:none;"></iframe>
+  </div>
+</div>
+
+<script>
+  function openCert(pdfUrl) {
+    document.getElementById('certFrame').src = pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0';
+    document.getElementById('certModal').style.display = 'block';
+  }
+  function closeCert() {
+    document.getElementById('certModal').style.display = 'none';
+    document.getElementById('certFrame').src = '';
+  }
+</script>
 
 
 <!--
@@ -28,7 +47,7 @@ author_profile: true
 **2021** — Presenter, 10th International Conference on Information and Automation for Sustainability (ICIAfS) 2021, Presented research paper in an ONLINE mode, Sri Lanka. [CERTIFICATE](https://drive.google.com/file/d/1wDWPOrO5tUuoFml6YCKyJG8PqSlHHgMt/view?usp=sharing) <br>
 **2020** — Presenter, IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2020, Presented research paper in an ONLINE mode, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1VZvjoTaM8ERC5wVH_X0b6AhsrAUQpqFD/view?usp=sharing) <br>
 **2020** — Presenter, 17th India Council International Conference (INDICON) 2020, Presented research paper in an ONLINE mode, New Delhi. [CERTIFICATE](https://drive.google.com/file/d/1OURKAnGHBWVbbwOqsmVJVs3EzEzaE7Vu/view?usp=sharing) <br>
--->
+
 
 ### Invited Talks
 
@@ -98,33 +117,6 @@ author_profile: true
 * **Four-Day Workshop**, "Massive MIMO and mmWave MIMO 5G networks" | IIT Kanpur, India (January 03–06, 2019).
 * **Two-Day National Workshop**, "5G and IoT - The New Internet Perspective" | The LNMIIT, Jaipur, India (December 08–09, 2018).
 * **Online Course**, "UAV Remote Sensing and Applications" | Organized by Anand International College of Engineering, Jaipur, India (July 03–07, 2017).
-
-
-
-<!-- Certificate Pop-up Modal -->
-<div id="certModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.8);">
-  <div style="position:relative; margin:3% auto; width:85%; max-width:900px; height:85%; background:#fff; border-radius:6px; overflow:hidden;">
-    <button onclick="closeCert()" style="position:absolute; top:10px; right:15px; z-index:10000; background:#d9534f; color:#fff; border:none; padding:6px 12px; font-size:14px; font-weight:bold; border-radius:4px; cursor:pointer;">✕ Close</button>
-    <iframe id="certFrame" src="" width="100%" height="100%" style="border:none;"></iframe>
-  </div>
-</div>
-
-<script>
-  function openCert(pdfUrl) {
-    document.getElementById('certFrame').src = pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0';
-    document.getElementById('certModal').style.display = 'block';
-  }
-  function closeCert() {
-    document.getElementById('certModal').style.display = 'none';
-    document.getElementById('certFrame').src = '';
-  }
-  window.onclick = function(event) {
-    var modal = document.getElementById('certModal');
-    if (event.target == modal) {
-      closeCert();
-    }
-  }
-</script>
 * **Short-Term Course**, "VLSI through ICT" | Organized by NITTTR, Anand ICE, Jaipur, India (March 14–18, 2017).
 * **Two-Day Workshop**, "Antenna design and simulations using FEKO" | Amity Jaipur, India (November 13–14, 2014).
 * **Five-Day Short-Term Course (STC)**, "Advancement of Signal Processing and Communications" | MNIT, Jaipur, India (May 19–23, 2014).
