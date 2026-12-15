@@ -13,9 +13,31 @@ My 2024 Ph.D. work analyzed "Analysis of NOMA over TWDP Fading for 5G and Beyond
 
 ## Collaborators
 I actively collaborate with researchers across India and international institutions:
-* **Dr. Divyang Rawal** — LNM Institute of Information Technology
+
+### International Collaborators
+* **Prof. Pei Xiao** — University of Surrey, UK
+* **Prof. Zilong Liu** — University of Essex, UK
+* **Prof. D. N. K. Jayakody** — Universidade Lusófona de Humanidades e Tecnologias/ SLIIT
+
+### National Collaborators (India)
 * **Prof. Vijay Kumar Chakka** — Shiv Nadar University
-* **Prof. Pei Xiao** — University of Surrey
-* **Dr. Dharmendra Dixit** — Motilal Nehru National Institute of Technology (MNNIT)
+* **Prof. Vivek Ashok Bohara** — IIIT-Delhi
+* **Prof. Parul Garg** — Netaji Subhas University of Technology (NSUT), New Delhi
+* **Dr. Dharmendra Dixit** — Motilal Nehru National Institute of Technology (MNNIT) Allahabad, Prayagraj
+* **Dr. Nikhil Sharma** — Military College of Telecommunication Engineering (MCTE), Ministry of Defence
+* **Dr. Sanjeev Sharma** — Indian Institute of Technology (BHU), Varanasi
+* **Dr. Mahendra K. Shukla** — ABV-Indian Institute of Information Technology and Management (IIITM), Gwalior
+* **Dr. Gurinder Singh** — Delhi University
+  
+### Doctoral Student (Co-authors)
+* **Dr. Kotha Venugopalachary** — UPES, Dehradun (Research Scholar, Shiv Nadar University)
+* **Dr. Akshita Gupta** — Postdoctoral University of Dublin
+* **Ms. Sandhya Soni** — LNM Institute of Information Technology (LNMIIT), Jaipur
+* **Dr. Nilesh Banker** — Government Engineering College (GEC), Gandhinagar
+
+### Home Institute & Industry
+* **Dr. Divyang Rawal** (Thesis Supervisor) — LNM Institute of Information Technology (LNMIIT), Jaipur
+* **Prof. Ranjan Gangopadhyay** — LNM Institute of Information Technology (LNMIIT), Jaipur
+* **Dr. Laxmikant Minz** — Parallel Wireless
 
 
