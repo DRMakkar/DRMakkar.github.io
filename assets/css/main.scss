@@ -30,9 +30,9 @@
     "layout/sidebar"
 ;
 
-/* Global rule: stretches the main container uniformly across all pages */
+/* Global rule: fits header + main + footer cleanly inside 100vh on short pages */
 #main {
-  min-height: calc(100vh - 160px) !important;
+  min-height: calc(100vh - 250px) !important;
   display: flow-root !important;
 }
 
