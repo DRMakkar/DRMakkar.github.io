@@ -9,6 +9,6 @@ authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Ra
 category: "conferences"
 ---
 
-<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana and H. Soni  **(Poster Track)**
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana and H. Soni  *(Poster Track)* **(Supported in part by Telecom Centres of Excellence (TCOE)-DoT, India)**
 
 [Access here](https://www.researchgate.net/publication/418965069_Performance_of_Cooperative_NOMA_Systems_Over_Mixed_Gamma-Gamma_and_TWDP_Fading)
