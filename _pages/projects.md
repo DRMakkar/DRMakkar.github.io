@@ -5,6 +5,22 @@ permalink: /projects/
 author_profile: true
 ---
 
+<style>
+  .archive p,
+  .archive li,
+  .archive ul li {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 6px !important;
+  }
+  .archive h3 {
+    font-size: 18px !important;
+    margin-top: 1.2em !important;
+    margin-bottom: 0.5em !important;
+  }
+</style>
+
+
 ## Industry Level
 
 ### Drone-aided FSO VLC based 6G-Communication for Low/High Altitude Platforms (LAP/HAP) (Feb'26–Present)
