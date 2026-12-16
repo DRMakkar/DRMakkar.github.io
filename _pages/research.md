@@ -5,6 +5,22 @@ permalink: /research/
 author_profile: true
 ---
 
+<style>
+  .archive p,
+  .archive li,
+  .archive ul li {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 6px !important;
+  }
+  .archive h3 {
+    font-size: 18px !important;
+    margin-top: 1.2em !important;
+    margin-bottom: 0.5em !important;
+  }
+</style>
+
+
 ## Research Interests
 My work explores physical-layer wireless designs for 5G and 6G networks, focusing on areas like reconfigurable surfaces, index modulation, cooperative relaying, and non-orthogonal multiple access. I also investigate low-complexity MIMO receivers, optical/terahertz links, and small-scale fading models.
 
