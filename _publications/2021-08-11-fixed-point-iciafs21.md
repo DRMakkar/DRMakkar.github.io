@@ -1,5 +1,5 @@
 ---
-title: "<u>Fixed-Point MIMO Detector for 5G New Radio</u>"
+title: "Fixed-Point MIMO Detector for 5G New Radio"
 collection: publications
 permalink: /publication/2021-iciafs
 date: 2021-08-11
