@@ -5,6 +5,21 @@ permalink: /professional-activities/
 author_profile: true
 ---
 
+<style>
+  .archive p,
+  .archive li,
+  .archive ul li {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 4px !important;
+  }
+  .archive h3 {
+    font-size: 16px !important;
+    margin-top: 1.2em !important;
+    margin-bottom: 0.5em !important;
+  }
+</style>
+
 
 ### Service to International Journals
 <!--
@@ -32,14 +47,14 @@ author_profile: true
 * Reviewer for IEEE India Council International Subsections Conference **(INDISCON)** 2026. <!--[Certificate](/assets/certificates/0558_Rahul_Makkar INDISCON 2026.pdf)-->
 * Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies **(CONECCT)** 2026. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
 * TPC member in IEEE International Conference on Advanced Networks and Telecommunications Systems **(ANTS)** 2025 - [TPC member List - ANTS 2025](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11429782)
-* TPC member in IEEE Future Networks World Forum **(FNWF)** 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee). 
+* TPC member in IEEE Future Networks World Forum **(FNWF)** 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee).
+* Reviewer for IEEE International Symposium on Personal, Indoor and Mobile Radio Communications **(PIMRC)**, 2025.
 * Reviewer for IEEE International Conference on Data, Decision and Systems **(ICDDS)** 2025. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
 * Chaired a session at IEEE Wireless Communications and Networking Conference **(WCNC)**, in Dubai, 2024.
 * TPC member in IEEE International Conference on Recent Advances and Innovations in Engineering **(ICRAIE)**, 2025 - 2022.
 * Reviewer for IEEE International Conference on Robotics, Communication and Soft Computing **(RCSC)**, 2025.
 * Reviewer for International Conference on Signal Processing and Integrated Networks **(SPIN)**, 2025.
 * Reviewer for IEEE Future Networks World Forum **(FNWF)** 2025 - 2023.
-* Reviewer for IEEE International Symposium on Personal, Indoor and Mobile Radio Communications **(PIMRC)**, 2025.
 * Reviewer for International Conference on Data, Decision and Systems **(ICDDS)**, 2024 - 2023.
 * Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2024 - 2021.
 * Reviewer for International Conference on recent trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC), 2024.
