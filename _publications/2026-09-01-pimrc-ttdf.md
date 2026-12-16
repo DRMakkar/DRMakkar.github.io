@@ -8,6 +8,6 @@ authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Ra
 category: "conferences"
 ---
 
-<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana, H. Soni and Z. Liu  **(Supported by Telecom Centres of Excellence (TCOE)-DoT, India)**
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana, H. Soni and Z. Liu  **(Supported in part by Telecom Centres of Excellence (TCOE)-DoT, India)**
 
 [Access here](https://ieeexplore.ieee.org/document/11711844)
