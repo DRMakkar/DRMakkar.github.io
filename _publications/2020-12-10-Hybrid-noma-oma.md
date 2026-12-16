@@ -11,6 +11,6 @@ authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Ra
 category: "conferences"
 ---
 
-<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, N. Sharma and V. K. Chakka **(Supported by 5G India Forum (5GIF) Independent Evaluation Group (IEG) for IMT-2020, associated with COAI, India.)**
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, N. Sharma and V. K. Chakka **(Supported in part by 5G India Forum (5GIF) Independent Evaluation Group (IEG) for IMT-2020, associated with COAI, India.)**
 
 [Access here](https://ieeexplore.ieee.org/abstract/document/9342149)
