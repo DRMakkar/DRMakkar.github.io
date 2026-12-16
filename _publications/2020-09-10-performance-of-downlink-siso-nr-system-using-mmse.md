@@ -11,7 +11,8 @@ authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, V. Ko
 category: "conferences"
 ---
 
-<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, V. Kotha, M. Sheeba Kumari, D. Rawal, V. K. Chakka and N. Kumar
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, V. Kotha, M. Sheeba Kumari, D. Rawal, V. K. Chakka and N. Kumar **(Supported by 5G India Forum (5GIF) Independent Evaluation
+Group (IEG) for IMT-2020, associated with COAI, India.)**
 
 [Access here](https://ieeexplore.ieee.org/document/9221267)
 
