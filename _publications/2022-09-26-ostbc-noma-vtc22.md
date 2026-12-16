@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance Analysis of OSTBC in NOMA Assisted Downlink System with SIC Errors</u>"
+title: "Performance Analysis of OSTBC in NOMA Assisted Downlink System with SIC Errors"
 collection: publications
 permalink: /publication/2022-vtc
 date: 2022-09-26
