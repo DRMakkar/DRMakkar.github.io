@@ -20,6 +20,9 @@ main:
   - title: "Projects"
     url: /projects/
 
+  - title: "Teaching"
+    url: /teaching/  
+
   - title: "Event Talks"
     url: /event-talks/    
     
