@@ -29,6 +29,7 @@ author_profile: true
 * Reviewer for IEEE International Conference on Technology, Engineering, Management for Societal Impact (TEMSMET) 2026. <!--[Certificate](/assets/certificates/Certificate - Dr. Rahul Makkar TEMSMET 2026.pdf)-->
 * Reviewer for IEEE India Council International Subsections Conference (INDISCON) 2026. <!--[Certificate](/assets/certificates/0558_Rahul_Makkar INDISCON 2026.pdf)-->
 * Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies (IEEE CONECCT) 2026. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
+* TPC member in IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2025 - [TPC member List - ANTS 2025](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11429782)
 * TPC member in IEEE Future Networks World Forum (FNWF) 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee). 
 * Reviewer for IEEE International Conference on Data, Decision and Systems (ICDDS) 2025. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
 * Chaired a session at IEEE Wireless Communications and Networking Conference (WCNC), in Dubai, 2024.
