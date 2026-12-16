@@ -1,5 +1,5 @@
 ---
-title: "<u>On Performance of Cooperative OFDM System with Subcarrier Number Modulation</u>"
+title: "On Performance of Cooperative OFDM System with Subcarrier Number Modulation"
 collection: publications
 permalink: /publication/2024-wcnc
 date: 2024-04-21
