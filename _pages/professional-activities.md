@@ -9,12 +9,12 @@ author_profile: true
   .archive p,
   .archive li,
   .archive ul li {
-    font-size: 13px !important;
-    line-height: 1.4 !important;
-    margin-bottom: 4px !important;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 6px !important;
   }
   .archive h3 {
-    font-size: 16px !important;
+    font-size: 18px !important;
     margin-top: 1.2em !important;
     margin-bottom: 0.5em !important;
   }
