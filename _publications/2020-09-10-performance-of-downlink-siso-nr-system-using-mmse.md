@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2020_5GWF
 excerpt: # "This paper investigates the performance analysis of the M-QAM scheme under Two-Wave with Diffuse Power (TWDP) fading conditions when utilizing a multiple receive antennas system."
 date: 2020-09-10
-venue: "<strong>2020 IEEE 3rd 5G World Forum (5GWF)</strong>"
+venue: "<strong>IEEE 3rd 5G World Forum (5GWF)</strong>"
 paperurl: # 
 citation: # 
 authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, V. Kotha, M. Sheeba Kumari, D. Rawal, V. K. Chakka and N. Kumar'
