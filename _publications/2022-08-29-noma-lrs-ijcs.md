@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance analysis of least reliable symbol based ordered successive interference cancelation detection method for uplink NOMA</u>"
+title: "Performance analysis of least reliable symbol based ordered successive interference cancelation detection method for uplink NOMA"
 collection: publications
 permalink: /publication/2022-noma-lrs
 date: 2022-08-29
