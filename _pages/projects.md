@@ -31,7 +31,7 @@ author_profile: true
 ## Undergraduate (B.Tech.) Projects (Supervised)
 
 ### Efficient Longest Shortest Path Computation in High-Eccentricity Tree Graphs (2025)
-* **Students:** Mohammad Sarim
+* **Student:** Mohammad Sarim
 * **Institute:** Indian Institute of Information Technology (IIIT) Kota
 * **Brief:** This work introduces an optimized Breadth-First Search (BFS) algorithm using two-pass tree diameter detection and epicentre-based path expansion to find the longest shortest path between arbitrary nodes in $$\mathcal{O}(N)$$ complexity. By avoiding the $$\mathcal{O}(N \log N)$$ preprocessing overhead of classical Binary Lifting, it delivers superior runtime and memory efficiency on high-eccentricity graphs for applications in social networking, network optimization, and transportation planning.
 * **Outcome:** Research paper titled *"Efficient Longest Shortest Path Computation in High-Eccentricity Tree Graphs"* published in IEEE International Conference on Intelligent Signal Processing and Effective Communication Technologies (INSPECT), Gwalior, India, 2025. [LINK](https://ieeexplore.ieee.org/document/11350938)
