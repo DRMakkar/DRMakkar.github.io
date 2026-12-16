@@ -5,16 +5,6 @@ permalink: /professional-activities/
 author_profile: true
 ---
 
-<style>
-  .page__content p,
-  .page__content li {
-    font-size: 0.8em;
-    line-height: 1.45;
-  }
-  .page__content h3 {
-    font-size: 1.05em;
-  }
-</style>
 
 ### Service to International Journals
 <!--
@@ -31,25 +21,26 @@ author_profile: true
 * Reviewer for Journal of Electronics and Electrical Engineering.
 -->
 * Dr. Rahul Makkar serves as a peer reviewer for prominent academic journals across IEEE, Springer, and Elsevier. His editorial and review contributions include:
-* **IEEE:** *IEEE Transactions on Wireless Communications (TWC)*, *IEEE Transactions on Mobile Computing (TMC)*, *IEEE Communications Letters (CL)*, and *IEEE Transactions on Sustainable Computing (TSUSC)*.
-* **Springer:** *Journal of Telecommunication Systems* and *International Journal of Wireless Personal Communications (WPC)*.
-* **Elsevier & Others:** *Elsevier Publication*, *Journal of Digital Signal Processing (DSP)*, *Physical Communication*, *International Journal of Communications Systems (IJCS)*, and *Journal of Electronics and Electrical Engineering*.
+* **IEEE:** *IEEE Transactions on Wireless Communications **(TWC)***, *IEEE Transactions on Green Communications and Networking **(TGCN)***, *IEEE Communications Letters **(CL)***, and *IEEE Transactions on Sustainable Computing **(TSUSC)***.
+* **Springer:** *Journal of Telecommunication Systems* and *International Journal of Wireless Personal Communications **(WPC)***.
+* **Elsevier & Others:** *Elsevier Publication*, *Journal of Digital Signal Processing **(DSP)***, *Physical Communication **(PhyCom)***, *International Journal of Communications Systems **(IJCS)***, and *Journal of Electronics and Electrical Engineering*.
 
 ### Service to International Conferences
-* Reviewer for IEEE Future Networks World Forum (FNWF) 2026. <!--[Certificate](/assets/certificates/fnwf26-certificate.pdf)-->
-* Reviewer for IEEE International Conference on Technology, Engineering, Management for Societal Impact (TEMSMET) 2026. <!--[Certificate](/assets/certificates/Certificate - Dr. Rahul Makkar TEMSMET 2026.pdf)-->
-* Reviewer for IEEE India Council International Subsections Conference (INDISCON) 2026. <!--[Certificate](/assets/certificates/0558_Rahul_Makkar INDISCON 2026.pdf)-->
-* Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies (IEEE CONECCT) 2026. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
-* TPC member in IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2025 - [TPC member List - ANTS 2025](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11429782)
-* TPC member in IEEE Future Networks World Forum (FNWF) 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee). 
-* Reviewer for IEEE International Conference on Data, Decision and Systems (ICDDS) 2025. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
-* Chaired a session at IEEE Wireless Communications and Networking Conference (WCNC), in Dubai, 2024.
-* TPC member in IEEE International Conference on Recent Advances and Innovations in Engineering (ICRAIE), 2025 - 2022.
-* Reviewer for IEEE International Conference on Robotics, Communication and Soft Computing (RCSC ’ 2025).
-* Reviewer for International Conference on Signal Processing and Integrated Networks (SPIN 2025).
-* Reviewer for IEEE Future Networks World Forum (FNWF) 2025 - 2023.
-* Reviewer for IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), 2025.
-* Reviewer for International Conference on Data, Decision and Systems (ICDDS), 2024 - 2023.
+* Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems **(ANTS)** 2026.
+* Reviewer for IEEE Future Networks World Forum **(FNWF)** 2026. <!--[Certificate](/assets/certificates/fnwf26-certificate.pdf)-->
+* Reviewer for IEEE International Conference on Technology, Engineering, Management for Societal Impact **(TEMSMET)** 2026. <!--[Certificate](/assets/certificates/Certificate - Dr. Rahul Makkar TEMSMET 2026.pdf)-->
+* Reviewer for IEEE India Council International Subsections Conference **(INDISCON)** 2026. <!--[Certificate](/assets/certificates/0558_Rahul_Makkar INDISCON 2026.pdf)-->
+* Reviewer for IEEE International Conference on Electronics, Computing and Communication Technologies **(CONECCT)** 2026. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
+* TPC member in IEEE International Conference on Advanced Networks and Telecommunications Systems **(ANTS)** 2025 - [TPC member List - ANTS 2025](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11429782)
+* TPC member in IEEE Future Networks World Forum **(FNWF)** 2025 - [TPC member List - FNWF 2025](https://fnwf2025.ieee.org/committees/technical-program-committee). 
+* Reviewer for IEEE International Conference on Data, Decision and Systems **(ICDDS)** 2025. <!--[Certificate](/assets/certificates/IEEE CONECCT 2026.pdf)-->
+* Chaired a session at IEEE Wireless Communications and Networking Conference **(WCNC)**, in Dubai, 2024.
+* TPC member in IEEE International Conference on Recent Advances and Innovations in Engineering **(ICRAIE)**, 2025 - 2022.
+* Reviewer for IEEE International Conference on Robotics, Communication and Soft Computing **(RCSC)**, 2025.
+* Reviewer for International Conference on Signal Processing and Integrated Networks **(SPIN)**, 2025.
+* Reviewer for IEEE Future Networks World Forum **(FNWF)** 2025 - 2023.
+* Reviewer for IEEE International Symposium on Personal, Indoor and Mobile Radio Communications **(PIMRC)**, 2025.
+* Reviewer for International Conference on Data, Decision and Systems **(ICDDS)**, 2024 - 2023.
 * Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2024 - 2021.
 * Reviewer for International Conference on recent trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC), 2024.
 * Reviewer for IEEE 6th Conference on Information and Communication Technology (IEEE-CICT 2022).
