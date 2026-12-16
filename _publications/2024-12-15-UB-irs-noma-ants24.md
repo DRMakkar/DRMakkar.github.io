@@ -8,6 +8,6 @@ authors: 'S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></spa
 category: "conferences"
 ---
 
-S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, N. Sharma and V. K. Chakka  **(Supported by [5GIF-6GCG] 5G India Forum based 6G Cooperation Group in association with the Cellular Operators Association of India (COAI), India.)**
+S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, N. Sharma and V. K. Chakka  **(Supported in part by [5GIF-6GCG] 5G India Forum based 6G Cooperation Group in association with the Cellular Operators Association of India (COAI), India.)**
 
 [Access here](https://ieeexplore.ieee.org/abstract/document/10898748)
