@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance of Uplink NOMA-MIMO System with Joint DPC-OSIC Detector</u>"
+title: "Performance of Uplink NOMA-MIMO System with Joint DPC-OSIC Detector"
 collection: publications
 permalink: /publication/2021-tencon
 date: 2021-12-07
