@@ -3,11 +3,11 @@ title: "On Performance of Dual-Hop Relaying over Mixed Gamma-Gamma and TWDP Fadi
 collection: publications
 permalink: /publication/2026-pimrc-ttdf
 date: 2026-09-01
-venue: "2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)"
-authors: R. Makkar, D. Rawal, R. Rana, H. Soni and Z. Liu
+venue: "<strong>IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)</strong>"
+authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana, H. Soni and Z. Liu'
 category: "conferences"
 ---
 
-R. Makkar, D. Rawal, R. Rana, H. Soni and Z. Liu
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, R. Rana, H. Soni and Z. Liu
 
 [Access here](https://ieeexplore.ieee.org/document/11711844)
