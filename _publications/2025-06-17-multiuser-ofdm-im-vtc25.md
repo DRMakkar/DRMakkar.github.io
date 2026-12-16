@@ -8,6 +8,6 @@ authors: 'S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></spa
 category: "conferences"
 ---
 
-S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, G. Singh, V. A. Bohara and Z. Liu **(Supported by Telecom Centres of Excellence (TCOE), India)**
+S. Soni, <span style="color: #E67E22;"><strong>R. Makkar</strong></span>, D. Rawal, G. Singh, V. A. Bohara and Z. Liu **(Supported in part by Telecom Centres of Excellence (TCOE), India)**
 
 [Access here](https://ieeexplore.ieee.org/abstract/document/11174679)
