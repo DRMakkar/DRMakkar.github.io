@@ -84,7 +84,7 @@ author_profile: true
 * **Students:** Manan Daderwal, Abhinav Rawat *(LNMIIT Jaipur)*
 * **Primary Supervisor:** Dr. Nikhil Sharma and Dr. Divyang Rawal
 * **Brief:** This project introduces a cooperative relaying transceiver for Li-Fi systems that receives and synchronously retransmits optical signals to overcome line-of-sight (LOS) blockages and extend communication range. By maintaining high-speed, lossless data transfer across larger or obstructed spaces while retaining the inherent physical-layer security of visible light, it expands Li-Fi's practicality over traditional Wi-Fi.
-* **Outcome:** Research work titled *"Implementation of Cooperative Relaying based Li-Fi Infrared Communication"* demonstrated in Recent Trends in Space Technology (RTST - 2024) at MNIT Jaipur. [LINK](files/LiFi_Paper_MNIT_RTST_2024.pdf)
+* **Outcome:** Research work titled *"Implementation of Cooperative Relaying based Li-Fi Infrared Communication"* demonstrated in Recent Trends in Space Technology (RTST - 2024) at MNIT Jaipur. [LINK](/files/LiFi_Paper_MNIT_RTST_2024.pdf)
 
 ### Channel Estimation in LTE & Beyond Wireless Systems (2022)
 * **Students:** Shreya Sharad *(Shiv Nadar University, Greater Noida)*
