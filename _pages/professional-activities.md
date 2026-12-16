@@ -5,6 +5,17 @@ permalink: /professional-activities/
 author_profile: true
 ---
 
+<style>
+  .page__content p,
+  .page__content li {
+    font-size: 0.8em;
+    line-height: 1.45;
+  }
+  .page__content h3 {
+    font-size: 1.05em;
+  }
+</style>
+
 ### Service to International Journals
 <!--
 * Reviewer for IEEE Transactions on Wireless Communications (TWC).
