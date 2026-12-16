@@ -7,6 +7,6 @@ venue: "<strong>10th International Conference on Information and Automation for 
 authors: '<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, K. Ashish, D. Rawal and N. Sharma'
 category: "conferences"
 ---
-<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, K. Ashish, D. Rawal and N. Sharma
+<span style="color: #E67E22;"><strong>R. Makkar</strong></span>, K. Ashish, D. Rawal and N. Sharma **(Supported by 5G India Forum (5GIF) Independent Evaluation Group (IEG) for IMT-2020, associated with COAI, India.)**
 
 [Access here](https://ieeexplore.ieee.org/document/9605829)
