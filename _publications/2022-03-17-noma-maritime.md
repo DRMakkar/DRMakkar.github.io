@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance analysis of non-orthogonal multiple access assisted cooperative maritime communication system over two-wave with diffuse power fading</u>"
+title: "Performance analysis of non-orthogonal multiple access assisted cooperative maritime communication system over two-wave with diffuse power fading"
 collection: publications
 permalink: /publication/2022-noma-maritime
 date: 2022-03-17
