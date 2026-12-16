@@ -1,5 +1,5 @@
 ---
-title: "<u>Pilot Interpolation Based Channel Estimation for LTE Systems</u>"
+title: "Pilot Interpolation Based Channel Estimation for LTE Systems"
 collection: publications
 permalink: /publication/2020-LTE_channel-estimation
 date: 2020-03-01
