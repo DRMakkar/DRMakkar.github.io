@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance of Downlink SISO NR System using MMSE-IRC Receiver</u>"
+title: "Performance of Downlink SISO NR System using MMSE-IRC Receiver"
 collection: publications
 permalink: /publication/2020_5GWF
 excerpt: # "This paper investigates the performance analysis of the M-QAM scheme under Two-Wave with Diffuse Power (TWDP) fading conditions when utilizing a multiple receive antennas system."
