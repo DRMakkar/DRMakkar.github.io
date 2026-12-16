@@ -1,5 +1,5 @@
 ---
-title: "<u>Low Complexity Based QR-LRL OSIC Detector for Downlink NOMA-MIMO Systems</u>"
+title: "Low Complexity Based QR-LRL OSIC Detector for Downlink NOMA-MIMO Systems"
 collection: publications
 permalink: /publication/2020-ants
 date: 2020-12-14
