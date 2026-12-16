@@ -9,28 +9,31 @@ author_profile: true
 
 ### Drone-aided FSO VLC based 6G-Communication for Low/High Altitude Platforms (LAP/HAP) (Feb'26–Present)
 * **Role:** Research Associate (Postdoctoral Fellow)
+* **PI:** Dr. Divyang Rawal
 * **Funding Agency:** Telecom Technology Development Fund (TTDF), Department of Telecommunications (DoT), Govt. of India
 
 <br>
 
 ### Development of 5G and Beyond Wireless Repeater (Relay Node) for Signal Coverage in Underground Wireless Scenarios (Aug'23–Jul'24)
 * **Role:** Researcher
+* **PI:** Dr. Divyang Rawal
 * **Funding Agency:** Digital Communication Innovation Square (DCIS), Telecom Centres of Excellence (TCoE), India
 
 <br>
 
 ### Development of a High data rate Visible Light Communication System for Green Wireless Technology and Healthcare (Aug'23–Jul'24)
 * **Role:** Researcher
+* **PI:** Dr. Nikhil Sharma
 * **Funding Agency:** Promoting Innovations in Individuals, Startups and MSMEs (PRISM), Department of Scientific and Industrial Research (DSIR), Govt. of India
 
 ---
 
-## UG Projects (Supervised)
+## Undergraduate (B.Tech.) Projects (Supervised)
 
 ### Efficient Longest Shortest Path Computation in High-Eccentricity Tree Graphs (2025)
 * **Students:** Mohammad Sarim
 * **Institute:** Indian Institute of Information Technology (IIIT) Kota
-* **Brief:** This work introduces an optimized Breadth-First Search (BFS) algorithm using two-pass tree diameter detection and epicentre-based path expansion to find the longest shortest path between arbitrary nodes in \(\mathcal{O}(N)\) complexity. By avoiding the \(\mathcal{O}(N \log N)\) preprocessing overhead of classical Binary Lifting, it delivers superior runtime and memory efficiency on high-eccentricity graphs for applications in social networking, network optimization, and transportation planning.
+* **Brief:** This work introduces an optimized Breadth-First Search (BFS) algorithm using two-pass tree diameter detection and epicentre-based path expansion to find the longest shortest path between arbitrary nodes in $$\mathcal{O}(N)$$ complexity. By avoiding the $$\mathcal{O}(N \log N)$$ preprocessing overhead of classical Binary Lifting, it delivers superior runtime and memory efficiency on high-eccentricity graphs for applications in social networking, network optimization, and transportation planning.
 * **Outcome:** Research paper titled *"Efficient Longest Shortest Path Computation in High-Eccentricity Tree Graphs"* published in IEEE International Conference on Intelligent Signal Processing and Effective Communication Technologies (INSPECT), Gwalior, India, 2025. [LINK](https://ieeexplore.ieee.org/document/11350938)
 
 ### Li-Fi Data Transmission Using Arduino (2025–26)
@@ -69,7 +72,7 @@ author_profile: true
 * **Brief:** This project presents a hand gesture recognition system built using MATLAB computer vision and image processing techniques to enable touchless human-machine interaction (HMI) from video input. It eliminates conventional mechanical input devices like keyboards and remotes, supporting practical automation tasks such as controlling home appliances, capturing and emailing photos, and operating smartphone media playback.
 
 
-## B.Tech. Projects (Mentored as Doctoral Scholar at LNMIIT)
+## Undergraduate (B.Tech.) Projects (Mentored as Doctoral Scholar at LNMIIT)
 
 ### Implementation/Simulation of 5G and Beyond Downlink System (2024)
 * **Students:** Kesar Bavda, Vaishnavi Shah, Shrey Panchal *(Government Engineering College, Gandhinagar)*
