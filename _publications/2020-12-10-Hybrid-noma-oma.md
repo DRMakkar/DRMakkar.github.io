@@ -1,5 +1,5 @@
 ---
-title: "<u>Performance Analysis of Hybrid NOMA-OMA Scheme for 5G NR System</u>"
+title: "Performance Analysis of Hybrid NOMA-OMA Scheme for 5G NR System"
 collection: publications
 permalink: /publication/2020_INDICON
 excerpt: # "This paper investigates the performance analysis of the M-QAM scheme under Two-Wave with Diffuse Power (TWDP) fading conditions when utilizing a multiple receive antennas system."
