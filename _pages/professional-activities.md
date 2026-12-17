@@ -56,7 +56,12 @@ author_profile: true
 * Reviewer for International Conference on Signal Processing and Integrated Networks **(SPIN)**, 2025.
 * Reviewer for IEEE Future Networks World Forum **(FNWF)** 2025 - 2023.
 * Reviewer for International Conference on Data, Decision and Systems **(ICDDS)**, 2024 - 2023.
-* Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2024 - 2021.
-* Reviewer for International Conference on recent trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC), 2024.
-* Reviewer for IEEE 6th Conference on Information and Communication Technology (IEEE-CICT 2022).
-* Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) 2021.
+* Reviewer for IEEE International Conference on Advanced Networks and Telecommunications Systems (**ANTS**), 2024 - 2021.
+* Reviewer for International Conference on recent trends in Microelectronics, Automation, Computing and Communications Systems (**ICMACC**), 2024.
+* Reviewer for IEEE 6th Conference on Information and Communication Technology (**CICT**), 2022.
+
+### Technical Inputs and Research Reflections
+
+- **Featured PhD Alumni Reflection: Research Journey from Doctoral Scholar to Senior Member, IEEE** — Invited *Alumni Desk* feature (Page 15), Department of ECE, The LNM Institute of Information Technology (LNMIIT), sharing technical growth in wireless communication, MATLAB/Simulink modeling, and mentorship. [Access here](https://lnmiit.ac.in/department/ece/newsletters/)
+- **Technical Note: Non-Orthogonal Multiple Access (NOMA) for 5G NR and IMT-2020** — Contributed *Research Thought* article discussing IMT-2020 targets, 5G NR use cases (eMBB, URLLC, and mMTC), and why NOMA addresses spectrum efficiency, power efficiency, and massive connectivity limits of conventional OMA. [Access here](https://lnmiit.ac.in/department/ece/newsletters/)
+
