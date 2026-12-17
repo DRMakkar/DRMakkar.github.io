@@ -36,7 +36,7 @@ I actively collaborate with researchers across India and international instituti
 * **Prof. D. N. K. Jayakody** — Universidade Lusófona de Humanidades e Tecnologias/ SLIIT
 
 ### National Collaborators (India)
-* **Prof. Vijay Kumar Chakka** — Shiv Nadar University
+* **Prof. Vijay Kumar Chakka** — Shiv Nadar University, Greater Noida
 * **Prof. Vivek Ashok Bohara** — IIIT-Delhi
 * **Prof. Parul Garg** — Netaji Subhas University of Technology (NSUT), New Delhi
 * **Dr. Dharmendra Dixit** — Motilal Nehru National Institute of Technology (MNNIT) Allahabad, Prayagraj
@@ -49,10 +49,10 @@ I actively collaborate with researchers across India and international instituti
 * **Dr. Divyang Rawal** (Thesis Supervisor) — LNM Institute of Information Technology (LNMIIT), Jaipur
 * **Prof. Ranjan Gangopadhyay** — LNM Institute of Information Technology (LNMIIT), Jaipur
 * **Dr. Laxmikant Minz** — Parallel Wireless
+* **Mr. Hardik Soni** — NavWireless Technologies Pvt. Ltd.
 
 ### Doctoral Student (Co-authors)
-* **Dr. Kotha Venugopalachary** — UPES, Dehradun (Research Scholar, Shiv Nadar University)
-* **Dr. Nilesh Banker** — Government Engineering College (GEC), Gandhinagar
-* **Dr. Sandhya Soni** — LNMIIT
-* **Dr. Akshita Gupta** — Postdoctoral University of Dublin 
-
+* **Dr. Akshita Gupta** 
+* **Dr. Nilesh Banker**
+* **Dr. Sandhya Soni** 
+* **Dr. Venugopalachary Kotha**
