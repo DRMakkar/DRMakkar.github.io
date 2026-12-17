@@ -62,6 +62,6 @@ author_profile: true
 
 ### Technical Inputs and Research Reflections
 
-- **Featured PhD Alumni Reflection: Research Journey from Doctoral Scholar to Senior Member, IEEE** — Invited *Alumni Desk* feature (Page 15), Department of ECE, The LNM Institute of Information Technology (LNMIIT), sharing technical growth in wireless communication, MATLAB/Simulink modeling, and mentorship. [Access here](https://lnmiit.ac.in/department/ece/newsletters/)
-- **Technical Note: Non-Orthogonal Multiple Access (NOMA) for 5G NR and IMT-2020** — Contributed *Research Thought* article discussing IMT-2020 targets, 5G NR use cases (eMBB, URLLC, and mMTC), and why NOMA addresses spectrum efficiency, power efficiency, and massive connectivity limits of conventional OMA. [Access here](https://lnmiit.ac.in/department/ece/newsletters/)
+- **Featured PhD Alumni Reflection: Research Journey from Doctoral Scholar to Senior Member, IEEE** — Invited *Alumni Desk* feature (Page 15), Department of ECE, The LNM Institute of Information Technology (LNMIIT), sharing technical growth in wireless communication, MATLAB/Simulink modeling, and mentorship. [Access here](/files/ECE_NL_Vol_5_Issue_2_2025_R1.pdf)
+- **Technical Note: Non-Orthogonal Multiple Access (NOMA) for 5G NR and IMT-2020** — Contributed *Research Thought* article discussing IMT-2020 targets, 5G NR use cases (eMBB, URLLC, and mMTC), and why NOMA addresses spectrum efficiency, power efficiency, and massive connectivity limits of conventional OMA. [Access here](/files/ECE_NL_10_(April-June)_2023.pdf)
 
