@@ -14,6 +14,11 @@ I received my Doctor of Philosophy degree supervised by [Dr. Divyang Rawal](http
 
 With over ten years of experience across academics and research, my primary research focus lies in 5G/6G PHY link-level simulations, cooperative communication, MIMO, OFDM, index modulation, intelligent reflecting surfaces (IRS), and NOMA analysis. I am actively working with [collaborators](/research/#collaborators) and further seeking joint collaborations to advance state-of-the-art research in the 6G wireless physical layer.
 
+<!--
+<div style="display: block; width: 100%; text-align: right !important; margin-top: 2rem;">
+  <em>&ldquo;The secret of getting ahead is getting started.&rdquo;</em> &ndash; <strong>Mark Twain</strong>
+</div>
+-->
 
 <!--
 ***
