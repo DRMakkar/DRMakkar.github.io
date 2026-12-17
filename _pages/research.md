@@ -42,6 +42,7 @@ I actively collaborate with researchers across India and international instituti
 * **Dr. Dharmendra Dixit** — Motilal Nehru National Institute of Technology (MNNIT) Allahabad, Prayagraj
 * **Dr. Nikhil Sharma** — Military College of Telecommunication Engineering (MCTE), Ministry of Defence
 * **Dr. Sanjeev Sharma** — Indian Institute of Technology (BHU), Varanasi
+* **Dr. Navin Kumar** — Amrita Vishwa Vidyapeetham, Bengaluru
 * **Dr. Mahendra K. Shukla** — ABV-Indian Institute of Information Technology and Management (IIITM), Gwalior
 * **Dr. Gurinder Singh** — Delhi University
   
@@ -52,7 +53,8 @@ I actively collaborate with researchers across India and international instituti
 * **Mr. Hardik Soni** — NavWireless Technologies Pvt. Ltd.
 
 ### Doctoral Student (Co-authors)
-* **Dr. Akshita Gupta** 
+* **Dr. Akshita Gupta**
+* **Dr. Monika Jain** 
 * **Dr. Nilesh Banker**
 * **Dr. Sandhya Soni** 
 * **Dr. Venugopalachary Kotha**
